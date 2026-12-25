@@ -1,9 +1,9 @@
 (function(root,factory){const api=factory();if(typeof module==='object'&&module.exports)module.exports=api;else root.PeakWeekAppleAuth=api;})(typeof globalThis!=='undefined'?globalThis:this,function(){
 'use strict';
-const defaultConfig=Object.freeze({enabled:false,clientId:'com.peakweek.lifter.web',redirectURI:'https://rickndanger-ctrl.github.io/PeakWeek/apple-first-preview/callback.html',pageOrigin:'https://rickndanger-ctrl.github.io',supabaseOrigin:'https://otgsdsvswiehymubkyki.supabase.co',publicKey:''});
+const defaultConfig=Object.freeze({enabled:false,clientId:'com.peakweek.lifter.web',redirectURI:'https://rickndanger-ctrl.github.io/PeakWeek/apple-first-preview/callback.html',pageOrigin:'https://rickndanger-ctrl.github.io',supabaseOrigin:'https://hhbzsxguwrawfpceikzx.supabase.co',publicKey:''});
 function validateConfig(c,origin){
  const redirect=new URL(c.redirectURI),supabase=new URL(c.supabaseOrigin);
- if(c.enabled!==true||typeof c.publicKey!=='string'||!c.publicKey||c.pageOrigin!==defaultConfig.pageOrigin||c.redirectURI!==defaultConfig.redirectURI||c.clientId!=='com.peakweek.lifter.web'||origin!==c.pageOrigin||redirect.origin!==origin||redirect.protocol!=='https:'||redirect.hash||redirect.search||supabase.origin!=='https://otgsdsvswiehymubkyki.supabase.co')throw {code:'unavailable'};
+ if(c.enabled!==true||typeof c.publicKey!=='string'||!c.publicKey||c.pageOrigin!==defaultConfig.pageOrigin||c.redirectURI!==defaultConfig.redirectURI||c.clientId!=='com.peakweek.lifter.web'||origin!==c.pageOrigin||redirect.origin!==origin||redirect.protocol!=='https:'||redirect.hash||redirect.search||supabase.origin!=='https://hhbzsxguwrawfpceikzx.supabase.co')throw {code:'unavailable'};
 }
 async function createAuthenticator({config,origin,apple,fetcher,cryptoImpl=globalThis.crypto}){
  validateConfig(config,origin);
