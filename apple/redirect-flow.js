@@ -55,7 +55,7 @@ function createStore(storage,now=()=>Date.now()){
  };
 }
 function createClient({config,pageOrigin,storage,fetcher,navigate,onStage=()=>{},cryptoImpl=globalThis.crypto,now=()=>Date.now(),sleep=ms=>new Promise(r=>setTimeout(r,ms)),pollAttempts=6,pollDelay=1500,requestTimeout=15000}){
- if(config?.enabled!==true||config.clientId!=='com.peakweek.lifter.web'||config.pageOrigin!==origin||pageOrigin!==origin||config.redirectURI!==callback||config.supabaseOrigin!=='https://otgsdsvswiehymubkyki.supabase.co')throw {code:'unavailable'};
+ if(config?.enabled!==true||config.clientId!=='com.peakweek.lifter.web'||config.pageOrigin!==origin||pageOrigin!==origin||config.redirectURI!==callback||config.supabaseOrigin!=='https://hhbzsxguwrawfpceikzx.supabase.co')throw {code:'unavailable'};
  const store=createStore(storage,now),base=config.supabaseOrigin+'/functions/v1/peakweek-native-api/onboarding/apple/';
  let busy=false;
  const hex=bytes=>Array.from(bytes,x=>x.toString(16).padStart(2,'0')).join('');
