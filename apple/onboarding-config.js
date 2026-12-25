@@ -6,5 +6,5 @@ window.PeakWeekAppleConfig=Object.freeze({
  clientId:'com.peakweek.lifter.web',
  redirectURI:'https://rickndanger-ctrl.github.io/PeakWeek/apple-first-preview/callback.html',
  pageOrigin:'https://rickndanger-ctrl.github.io',
- supabaseOrigin:'https://otgsdsvswiehymubkyki.supabase.co'
+ supabaseOrigin:'https://hhbzsxguwrawfpceikzx.supabase.co'
 });
