@@ -5,6 +5,6 @@ window.PeakWeekPrivateAppleConfig = Object.freeze({
   clientId: 'com.peakweek.lifter.web',
   redirectURI: 'https://rickndanger-ctrl.github.io/PeakWeek/apple-first-preview/callback.html',
   pageOrigin: 'https://rickndanger-ctrl.github.io',
-  supabaseOrigin: 'https://otgsdsvswiehymubkyki.supabase.co',
-  publicKey: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im90Z3Nkc3Zzd2llaHltdWJreWtpIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODkxODE4MzIsImV4cCI6MjEwNDc1NzgzMn0.qO0Fd4utx_nkHtLYqxtGL3qMkwxeoQlJxYW9VB-WxkA",
+  supabaseOrigin: 'https://hhbzsxguwrawfpceikzx.supabase.co',
+  publicKey: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImhoYnpzeGd1d3Jhd2ZwY2Vpa3p4Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTgxMzAxMjEsImV4cCI6MjExMzcwNjEyMX0.9TOpi32f7WO9C5yUHWUCsNlJZzIKUfYbvimRvsgp9KU",
 });
